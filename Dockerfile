@@ -14,4 +14,4 @@ RUN if [ -f requirements.txt ]; then pip install --no-cache-dir -r requirements.
 RUN ls -la /app
 
 # Команда для запуска бота
-CMD ["python3", "LocatorBot.py"]
+CMD ["python3", "locatorbot.py"]
